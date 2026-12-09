@@ -1,0 +1,36 @@
+{
+  "language": "JavaScript (ESM)",
+  "platform": "Node.js >=20",
+  "project_shape": "library",
+  "source_extensions": [
+    ".js"
+  ],
+  "testing": "deferred",
+  "build_command": "npm run build",
+  "workflow_checks": [
+    {
+      "workflow_id": "diagonal",
+      "command": "node examples/workflows.js diagonal"
+    },
+    {
+      "workflow_id": "sparse",
+      "command": "node examples/workflows.js sparse"
+    },
+    {
+      "workflow_id": "breakdown",
+      "command": "node examples/workflows.js breakdown"
+    },
+    {
+      "workflow_id": "density",
+      "command": "node examples/workflows.js density"
+    },
+    {
+      "workflow_id": "shift",
+      "command": "node examples/workflows.js shift"
+    },
+    {
+      "workflow_id": "shared",
+      "command": "node examples/workflows.js shared"
+    }
+  ]
+}
